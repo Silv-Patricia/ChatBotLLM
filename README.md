@@ -68,9 +68,9 @@ Para conversar com a IA, é necessário ter uma chave de API da Groq, que pode s
 ## 📸 Screenshots do Projeto
    <p align="center">
         <strong>☀️ Tema Claro</strong><br>
-        <img src="assets/screenshots/tema-claro.png" width="700" alt="ChatBot no tema claro, com a barra lateral de conversas e uma troca de mensagens com a IA">
+        <img src="assets\Screenshot\TemaClaro.png" width="700" alt="ChatBot no tema claro, com a barra lateral de conversas e uma troca de mensagens com a IA">
     </p>
    <p align="center">
         <strong>🌙 Tema Escuro</strong><br>
-        <img src="assets/screenshots/tema-escuro.png" width="700" alt="ChatBot no tema escuro, com a barra lateral de conversas e uma troca de mensagens com a IA">
+        <img src="assets\Screenshot\TemaEscuro.png" width="700" alt="ChatBot no tema escuro, com a barra lateral de conversas e uma troca de mensagens com a IA">
     </p>
